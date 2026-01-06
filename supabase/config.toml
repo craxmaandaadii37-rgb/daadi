@@ -1,0 +1,4 @@
+project_id = "rkjjrzkwgvncoeyiigfw"
+
+[functions.fitness-chat]
+verify_jwt = false
